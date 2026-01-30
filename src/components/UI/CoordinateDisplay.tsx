@@ -9,7 +9,10 @@ interface CoordinateDisplayProps {
   latitude?: number;
 }
 
-export default function CoordinateDisplay({ longitude, latitude }: CoordinateDisplayProps) {
+export default function CoordinateDisplay({
+  longitude,
+  latitude,
+}: CoordinateDisplayProps) {
   if (longitude === undefined || latitude === undefined) return null;
 
   return (

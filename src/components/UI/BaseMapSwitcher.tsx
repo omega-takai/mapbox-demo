@@ -10,7 +10,8 @@ const buttonStyles = tv({
   variants: {
     active: {
       true: 'bg-zinc-900 text-white dark:bg-zinc-100 dark:text-black',
-      false: 'hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-600 dark:text-zinc-400',
+      false:
+        'hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-600 dark:text-zinc-400',
     },
   },
 });
@@ -26,18 +27,25 @@ interface BaseMapSwitcherProps {
   onStyleChange: (style: string) => void;
 }
 
-export default function BaseMapSwitcher({ currentStyle, onStyleChange }: BaseMapSwitcherProps) {
+export default function BaseMapSwitcher({
+  currentStyle,
+  onStyleChange,
+}: BaseMapSwitcherProps) {
   return (
     <div className={switcherStyles()}>
       <button
-        className={buttonStyles({ active: currentStyle === MAP_STYLES.SATELLITE })}
+        className={buttonStyles({
+          active: currentStyle === MAP_STYLES.SATELLITE,
+        })}
         onClick={() => onStyleChange(MAP_STYLES.SATELLITE)}
       >
         <Satellite size={16} />
         <span>Satellite</span>
       </button>
       <button
-        className={buttonStyles({ active: currentStyle === MAP_STYLES.STREETS })}
+        className={buttonStyles({
+          active: currentStyle === MAP_STYLES.STREETS,
+        })}
         onClick={() => onStyleChange(MAP_STYLES.STREETS)}
       >
         <Map size={16} />

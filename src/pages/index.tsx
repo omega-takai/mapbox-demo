@@ -1,5 +1,5 @@
-import Head from "next/head";
-import MapboxMap from "@/components/Map/MapboxMap";
+import Head from 'next/head';
+import MapboxMap from '@/components/Map/MapboxMap';
 
 export default function Home() {
   return (
